@@ -1,0 +1,15 @@
+{
+  "name": "mt-react-better-auth-poc",
+  "private": true,
+  "packageManager": "pnpm@9.5.0",
+  "scripts": {
+    "setup": "bash scripts/setup.sh",
+    "dev": "pnpm --parallel --filter \"./apps/*\" dev",
+    "dev:api": "pnpm --filter @poc/api dev",
+    "dev:web": "pnpm --filter @poc/web dev",
+    "test": "pnpm --filter @poc/api test",
+    "typecheck": "pnpm -r typecheck",
+    "build": "pnpm -r build",
+    "db:migrate": "pnpm --filter @poc/api db:migrate"
+  }
+}
